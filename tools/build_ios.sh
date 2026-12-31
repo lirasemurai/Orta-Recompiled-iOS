@@ -49,7 +49,7 @@ mkdir -p "$DEPS/src" build/ios
 
 # ---- the toolkit (its lifter runs in [1], its runtime is compiled in [4])
 echo "[0/5] Toolkit $TK_TAG + the iOS patch"
-clone https://github.com/almost-drowned-rat/xboxrecomp-option-c.git "$TK_TAG" "$TK"
+clone https://github.com/almost-drowned-rat/Option-C.git "$TK_TAG" "$TK"
 for p in "$ROOT"/packaging/ios/toolkit/*.patch; do
     if git -C "$TK" apply --check "$p" 2>/dev/null; then
         git -C "$TK" apply "$p"
